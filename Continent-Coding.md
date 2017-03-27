@@ -54,7 +54,7 @@ The following countries have been approved for cross-category linkages.
 
 | Flag  | Name  |
 | :---: | :---- |
-| ![AR](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/AR/AR.png?raw=true) | Armenia |
+| ![AM](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/AM/AM.png?raw=true) | Armenia |
 | ![AZ](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/AZ/AZ.png?raw=true) | Azerbaijan |
 | ![CY](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/CY/CY.png?raw=true) | Cyprus |
 | ![EG](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AF/EG/EG.png?raw=true) | Egypt |
