@@ -1,6 +1,6 @@
-## Working with Countries
-
 This guide will help you find, name, and otherwise play with polities on *NBN*.
+
+## Working with Countries
 
 Within *NBN*, there are three second-level entities you are likely to search for:
 * Internationally recognized sovereign states
