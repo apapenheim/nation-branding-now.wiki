@@ -44,4 +44,21 @@ As Egypt ![EG](https://github.com/apapenheim/nation-branding-now/blob/master/ima
 
 ##### The boundary between Europe and Asia
 
-This project accepts a more permissive classification of what may be labelled a "European" country than does the UNSD. Any country excluded from Europe in M.49, but which has [completed accession to the Council of Europe](http://www.coe.int/en/web/portal/47-members-states) is eligible to have a redirect placed on `/EU/README.md`
+This project accepts a more permissive classification of what may be labelled a "European" country than does the UNSD. Any country excluded from Europe in M.49, but which has [completed accession to the Council of Europe](http://www.coe.int/en/web/portal/47-members-states) is eligible to have a redirect placed on `/EU/README.md`. 
+
+For example, the nation of Cyprus ![CY](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/CY/CY.png?raw=true) is considered (under M.49) to be in West Asia. Files for the country are stored at `/AS/CY/`. However, the Council of Europe counts the island nation among its member states. As readers may expect to find an entry for Cyprus at `/EU/README.md`, it is permissible to include a redirect to `/AS/CY/README.md` within the aforementioned file.
+
+##### List of designated transcontinental countries
+
+The following countries have been approved for cross-category linkages. 
+
+| Flag  | Name  |
+| :---: | :---- |
+| ![AR](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/AR/AR.png?raw=true) | Armenia |
+| ![AZ](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/AZ/AZ.png?raw=true) | Azerbaijan |
+| ![CY](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/CY/CY.png?raw=true) | Cyprus |
+| ![EG](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AF/EG/EG.png?raw=true) | Egypt |
+| ![GE](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/GE/GE.png?raw=true) | Georgia |
+| ![GL](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/NA/GL/GL.png?raw=true) | Greenland |
+| ![RU](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/EU/RU/RU.png?raw=true) | Russian Federation |
+| ![TR](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/TR/TR.png?raw=true) | Turkey |
