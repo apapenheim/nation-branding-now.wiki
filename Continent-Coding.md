@@ -58,7 +58,10 @@ The following countries have been approved for cross-category linkages.
 | ![AZ](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/AZ/AZ.png?raw=true) | Azerbaijan |
 | ![CY](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/CY/CY.png?raw=true) | Cyprus |
 | ![EG](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AF/EG/EG.png?raw=true) | Egypt |
+| ![TF](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AF/TF/TF.png?raw=true) | French Southern and Antarctic Territories |
 | ![GE](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/GE/GE.png?raw=true) | Georgia |
 | ![GL](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/NA/GL/GL.png?raw=true) | Greenland |
+| ![HM](https://github.com/apapenheim/nation-branding-now/bloc/master/images/FlagKit/OC/HM/HM.png?raw=true) | Heard Island and McDonald Islands |
 | ![RU](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/EU/RU/RU.png?raw=true) | Russian Federation |
+| ![GS](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/SA/GS/GS.png?raw=true) | South Georgia and South Sandwich Islands |
 | ![TR](https://github.com/apapenheim/nation-branding-now/blob/master/images/FlagKit/AS/TR/TR.png?raw=true) | Turkey |
