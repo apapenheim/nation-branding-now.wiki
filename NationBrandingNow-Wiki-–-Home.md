@@ -1,0 +1,1 @@
+This wiki is deprecated. Up-to-date guidelines are available on [the *NBN* documentation portal](https://nationbrandingnow.com/guide.html).
